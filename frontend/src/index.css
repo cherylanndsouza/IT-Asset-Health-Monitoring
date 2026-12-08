@@ -1,0 +1,60 @@
+:root {
+  font-family: Monaco, Consolas, 'JetBrains Mono', 'Courier New', monospace;
+  color: #e7edf6;
+  background: #0a0f17;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --background: #0a0f17;
+  --surface: #111925;
+  --border: #202b39;
+  --border-subtle: #1b2532;
+  --text: #e7edf6;
+  --text-soft: #bdc7d6;
+  --muted: #788597;
+  --accent: #7c91ff;
+  --accent-dim: rgb(124 145 255 / 10%);
+  --accent-border: rgb(124 145 255 / 28%);
+  --success: #3ddc97;
+  --warning: #f4be4d;
+  --danger: #ff6b6b;
+
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: var(--background);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 84% 0%, rgb(47 66 129 / 15%), transparent 32rem),
+    var(--background);
+  color: var(--text);
+}
+
+button {
+  font-family: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: rgb(124 145 255 / 30%);
+  color: var(--text);
+}
